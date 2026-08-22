@@ -1,2 +1,1 @@
-# roadmap.sh_NumberGuessing
-How to make a number guessing game on C++ tuto.
+tuto on site - https://roadmap.sh/projects/number-guessing-game
